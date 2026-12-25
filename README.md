@@ -558,35 +558,6 @@ Explore coding platforms and programming communities.
 
 ---
 
-## 🏅 GITHUB TROPHIES
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nina138-git&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" />
-
-</div>
-
----
-
-## 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nina138-git&bg_color=080B16&color=C4B5FD&line=6D5DFB&point=A78BFA&area=true&hide_border=true&custom_title=ENGINEERING%20ACTIVITY" width="100%" />
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/nina138-git/nina138-git/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
-
-</div>
-
----
 
 ## 🎯 CURRENT FOCUS
 
