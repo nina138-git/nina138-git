@@ -1,44 +1,44 @@
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:312E81,50:6D28D9,100:4338CA&text=Software%20Engineer&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Software%20%7C%20AI%20%7C%20Automation&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;AI+%26+Automation+Enthusiast;Full-Stack+Developer+in+Progress;Building+Practical+AI-Powered+Solutions;Turning+Ideas+Into+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:080B16,45:171D35,100:312E81&text=ALINA%20KASHIF&fontSize=43&fontColor=C4B5FD&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20AUTOMATION&descAlignY=58&descSize=14&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BS-Software%20Engineering-4F46E5?style=for-the-badge&logo=academia&logoColor=white" />
-<img src="https://img.shields.io/badge/University-The%20Islamia%20University%20of%20Bahawalpur-6D28D9?style=for-the-badge&logo=google-scholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-Pakistan-4338CA?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;AI+%26+Automation+Developer;Building+RAG-Powered+Applications;Exploring+Intelligent+Systems;Turning+Ideas+Into+Working+Solutions" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SOFTWARE%20ENGINEERING-080B16?style=for-the-badge&logo=academia&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/AI%20%26%20AUTOMATION-171D35?style=for-the-badge&logo=googlecloud&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/PAKISTAN-080B16?style=for-the-badge&logo=googlemaps&logoColor=A78BFA" />
 
 <br/><br/>
 
 <a href="https://github.com/nina138-git">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-0D1224?style=for-the-badge&logo=github&logoColor=C4B5FD" />
 </a>
 <a href="https://www.linkedin.com/in/alina-kashif-92b4b0360">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0D1224?style=for-the-badge&logo=linkedin&logoColor=A78BFA" />
 </a>
 <a href="mailto:alinakashif138@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-4338CA?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-0D1224?style=for-the-badge&logo=gmail&logoColor=C4B5FD" />
 </a>
 <a href="https://github.com/nina138-git">
-<img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-312E81?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-0D1224?style=for-the-badge&logo=github&logoColor=C4B5FD" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square" />
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=flat-square&color=4F46E5" />
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=flat-square&color=4338CA" />
+<img src="https://komarev.com/ghpvc/?username=nina138-git&label=PROFILE%20VIEWS&color=6D5DFB&style=flat-square" />
+<img src="https://img.shields.io/github/followers/nina138-git?label=FOLLOWERS&color=6D5DFB&style=flat-square" />
+<img src="https://img.shields.io/github/stars/nina138-git?affiliations=OWNER%2CCOLLABORATOR&label=STARS&color=6D5DFB&style=flat-square" />
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👩‍💻 ABOUT ME
 
 I'm a Software Engineering student passionate about designing, developing, and continuously improving intelligent software solutions.
 
@@ -69,41 +69,42 @@ My engineering mindset is centered around writing maintainable code, designing s
 
 ## 🛠️ TECH STACK
 
-Technologies and tools I work with across software development, automation, databases, and AI engineering.
+Technologies and tools I explore and use across software development, automation, databases, and AI engineering.
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" />
 </p>
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,mysql,oracle,supabase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql,oracle,supabase&theme=dark" />
 </p>
 
 ### Cloud, DevOps & Tooling
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,pycharm,linux,n8n&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,linux,docker&theme=dark" />
 </p>
 
 ### AI & Automation Ecosystem
 
 <p>
-<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/LLM%20Integration-6D28D9?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG%20Systems-4338CA?style=for-the-badge&logo=googlescholar&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Gemini-0D1224?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/n8n-0D1224?style=for-the-badge&logo=n8n&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/Supabase-0D1224?style=for-the-badge&logo=supabase&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D1224?style=for-the-badge&logo=postgresql&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/RAG%20Systems-0D1224?style=for-the-badge&logo=googlescholar&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/LLM%20Integration-0D1224?style=for-the-badge&logo=openai&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/Claude%20Code-0D1224?style=for-the-badge&logo=anthropic&logoColor=A78BFA" />
 </p>
 
 ---
@@ -112,14 +113,15 @@ Technologies and tools I work with across software development, automation, data
 
 | Domain | Proficiency | Details |
 |:---|:---:|:---|
-| Artificial Intelligence | Learning | AI-powered application development and intelligent systems |
+| Artificial Intelligence | Learning | AI fundamentals and intelligent application development |
 | Large Language Models | Learning | Gemini integration and LLM-powered applications |
-| Retrieval-Augmented Generation | Learning | Knowledge bases, embeddings, and vector search |
-| AI Automation | Learning | n8n workflows, AI agents, and API integrations |
+| Retrieval-Augmented Generation | Practical | Knowledge bases, embeddings, and vector search |
+| AI Automation | Practical | n8n workflows, AI agents, and API integrations |
 | Prompt Engineering | Learning | Structured prompts and context-aware AI interactions |
-| Vector Databases | Learning | Supabase vector storage and similarity search |
+| Vector Databases | Practical | Supabase vector storage and similarity search |
 | Conversational AI | Learning | Chatbots and intelligent assistant development |
 | Software Architecture | Learning | Modular application design and system integration |
+| AI-Assisted Development | Practical | Claude Code, code generation, debugging, and refactoring |
 
 ---
 
@@ -148,13 +150,41 @@ An AI-powered recipe assistant built around a Retrieval-Augmented Generation arc
 - Markdown-based recipe knowledge base.
 - Automated email generation and shopping-list workflows.
 
+**System Architecture**
+
+```text
+User Query
+    |
+    v
+n8n Workflow
+    |
+    v
+Question Processing
+    |
+    v
+Gemini Embeddings
+    |
+    v
+Supabase Vector Search
+    |
+    v
+Retrieved Recipe Context
+    |
+    v
+Gemini AI Model
+    |
+    v
+Structured Recipe Response
+```
+
 | Attribute | Details |
 |:---|:---|
 | **Stack** | n8n, Gemini, Supabase, PostgreSQL |
-| **Scale** | 15 Markdown knowledge-base files; 200+ recipes planned |
-| **Performance** | Semantic retrieval and context-based generation |
+| **Scale** | 15 Markdown files; 200+ recipes planned |
+| **Performance** | Semantic retrieval and contextual generation |
 | **Security** | Database access controls and credential management |
 | **Impact** | Simplifies recipe discovery and cooking assistance |
+| **Repository** | [Explore GitHub Repositories](https://github.com/nina138-git?tab=repositories) |
 
 **Engineering Highlights**
 
@@ -188,6 +218,33 @@ An intelligent assistance application designed to explore how AI-powered convers
 - Text-based AI responses.
 - Multilingual communication.
 
+**Planned Voice Interaction Architecture**
+
+```text
+Voice Input
+    |
+    v
+Speech-to-Text
+    |
+    v
+n8n Workflow
+    |
+    v
+RAG Knowledge Retrieval
+    |
+    v
+Google Gemini
+    |
+    v
+AI Response
+    |
+    v
+Text-to-Speech
+    |
+    v
+Voice Output
+```
+
 | Attribute | Details |
 |:---|:---|
 | **Stack** | n8n, Google Gemini, RAG, Voice Integration |
@@ -195,7 +252,7 @@ An intelligent assistance application designed to explore how AI-powered convers
 | **Performance** | Workflow-based processing and contextual responses |
 | **Security** | Privacy-conscious information handling |
 | **Impact** | Explores accessible AI-assisted communication |
-| **Repository** | [GitHub Repository]([https://github.com/YOUR_USERNAME/smart-elderly](https://github.com/sufyanch728/Smart-Elderly-Assistant-and-Care-Management-system.git)) |
+| **Repository** | [Smart Elderly Assistant](https://github.com/sufyanch728/Smart-Elderly-Assistant-and-Care-Management-system) |
 
 **Engineering Highlights**
 
@@ -225,11 +282,35 @@ The project connects theoretical concepts from Theory of Automata with a practic
 - Context-Free Grammar design.
 - Python-based parsing.
 - Tokenization using regular expressions.
-- Recursive parsing.
+- Recursive descent parsing.
 - Mathematical expression validation.
 - Parse-tree representation.
 - Expression evaluation.
 - Tkinter graphical interface.
+
+**Processing Architecture**
+
+```text
+Mathematical Expression
+          |
+          v
+      Tokenization
+          |
+          v
+     Grammar Rules
+          |
+          v
+   Syntax Validation
+          |
+          v
+      Parse Tree
+          |
+          v
+ Expression Evaluation
+          |
+          v
+      Final Result
+```
 
 | Attribute | Details |
 |:---|:---|
@@ -238,7 +319,7 @@ The project connects theoretical concepts from Theory of Automata with a practic
 | **Performance** | Token-based expression processing |
 | **Security** | Controlled grammar-based input validation |
 | **Impact** | Demonstrates practical compiler-design concepts |
-
+| **Repository** | [Explore GitHub Repositories](https://github.com/nina138-git?tab=repositories) |
 
 **Engineering Highlights**
 
@@ -290,6 +371,7 @@ A database-driven flight reservation application developed to explore desktop ap
 | **Performance** | Database-driven CRUD operations |
 | **Security** | Database credentials and access management |
 | **Impact** | Demonstrates relational database application development |
+| **Repository** | [Explore GitHub Repositories](https://github.com/nina138-git?tab=repositories) |
 
 **Engineering Highlights**
 
@@ -341,12 +423,12 @@ Developing practical software engineering skills through academic assignments, i
 | AI Engineering | Developing RAG-based applications and intelligent assistants |
 | Automation Engineering | Building workflow automation systems using n8n |
 | Software Development | Implementing practical Python and database projects |
-| Technical Research | Exploring AI integration and emerging software technologies |
+| Technical Learning | Completing professional courses in AI and AI-assisted development |
+| Creative Development | Participating in digital design and creativity programs |
 
 </div>
 
 ---
-
 
 ## 📜 CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
 
@@ -355,72 +437,108 @@ Professional learning, technical training, and recognized participation in techn
 ### Google
 
 <p>
-<img src="https://img.shields.io/badge/Google-Introduction%20to%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/GOOGLE-INTRODUCTION%20TO%20AI-0D1224?style=for-the-badge&logo=google&logoColor=A78BFA" />
 </p>
 
-**Introduction to AI**
+**01. Introduction to AI**
 
-- Completed training covering Artificial Intelligence fundamentals, how AI models work, and effective use of generative AI tools.
-- Explored responsible AI practices and smart prompting techniques.
+- Completed the Introduction to AI course by Google.
+- Covered Artificial Intelligence fundamentals and how AI models work.
+- Explored effective use of generative AI tools.
+- Learned responsible AI practices and smart prompting techniques.
 
 <p>
-<img src="https://img.shields.io/badge/Google-AI%20Productivity%20Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/GOOGLE-AI%20PRODUCTIVITY-0D1224?style=for-the-badge&logo=google&logoColor=A78BFA" />
 </p>
 
-**Maximize Productivity With AI Tools**
+**02. Maximize Productivity With AI Tools**
 
-- Learned to use AI tools to improve productivity, organize work, and save time.
-- Explored automation of repetitive tasks and practical AI applications in academic and professional workflows.
+- Completed Google's AI productivity course.
+- Explored AI tools for organizing work and saving time.
+- Learned practical approaches to automating repetitive tasks.
+- Studied how AI can improve productivity in academic and professional work.
 
 ### Claude Academy
 
 <p>
-<img src="https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20in%20Action-6D28D9?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/CLAUDE%20ACADEMY-CLAUDE%20CODE%20IN%20ACTION-0D1224?style=for-the-badge&logo=anthropic&logoColor=A78BFA" />
 </p>
 
-**Claude Code in Action**
+**03. Claude Code in Action**
 
-- Successfully completed a hands-on course focused on AI-assisted software development.
-- Explored code generation, debugging, refactoring, and building software projects with Claude Code.
+- Successfully completed a hands-on course on AI-assisted software development.
+- Explored code generation and debugging.
+- Learned refactoring techniques using Claude Code.
+- Studied how AI assistance can improve software development workflows.
 
 <sub>Issued: 28 November 2026</sub>
 
 ### Rise and Rights Initiatives & Online Learnify Academy
 
 <p>
-<img src="https://img.shields.io/badge/Certificate%20of%20Appreciation-Creative%20Design-8B5CF6?style=for-the-badge&logo=creativecommons&logoColor=white" />
+<img src="https://img.shields.io/badge/CERTIFICATE%20OF%20APPRECIATION-CREATIVE%20DESIGN-0D1224?style=for-the-badge&logo=creativecommons&logoColor=A78BFA" />
 </p>
 
-**Where Creativity Meets Design**
+**04. Where Creativity Meets Design**
 
-- Received a Certificate of Appreciation for active participation in the webinar.
-- Explored creative thinking, design principles, and the importance of creativity in modern digital design.
+- Received a Certificate of Appreciation for actively participating in the webinar.
+- Explored creative thinking and design principles.
+- Learned about the role of creativity in modern digital design.
 
 ### Online Learnify Academy
 
 <p>
-<img src="https://img.shields.io/badge/Online%20Learnify-Canva%20Design%20Workshop-7B2FF7?style=for-the-badge&logo=canva&logoColor=white" />
+<img src="https://img.shields.io/badge/ONLINE%20LEARNIFY-CANVA%20DESIGN%20WORKSHOP-0D1224?style=for-the-badge&logo=canva&logoColor=A78BFA" />
 </p>
 
-**Free Canva Design Workshop**
+**05. Free Canva Design Workshop**
 
-- Successfully completed practical training in Canva design.
-- Developed skills in creating social media posts, presentations, posters, and professional visual content.
+- Successfully completed the Free Canva Design Workshop.
+- Gained practical experience in creating social media posts.
+- Explored presentation, poster, and professional graphic design.
+- Developed practical skills using Canva.
 
 <sub>Issued: 9 July 2026</sub>
 
 ### Women Development Center – The Islamia University of Bahawalpur
 
 <p>
-<img src="https://img.shields.io/badge/Certificate%20of%20Appreciation-Digital%20Finance-4338CA?style=for-the-badge&logo=googlepay&logoColor=white" />
+<img src="https://img.shields.io/badge/CERTIFICATE%20OF%20APPRECIATION-DIGITAL%20FINANCE-0D1224?style=for-the-badge&logo=googlepay&logoColor=A78BFA" />
 </p>
 
-**Women Empowerment through Digital Finance and Banking Awareness**
+**06. Women Empowerment through Digital Finance and Banking Awareness**
 
 - Received a Certificate of Appreciation for participating in the awareness session.
-- Explored digital banking, financial literacy, and women's economic empowerment.
+- Explored digital banking and financial literacy.
+- Learned about women's economic empowerment through digital financial awareness.
 
 <sub>Issued: 7 May 2026</sub>
+
+---
+
+## 👨‍💻 CODING PROFILES
+
+Explore coding platforms and programming communities.
+
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LEETCODE-PROBLEM%20SOLVING-0D1224?style=for-the-badge&logo=leetcode&logoColor=A78BFA" />
+</a>
+
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GEEKSFORGEEKS-LEARNING-0D1224?style=for-the-badge&logo=geeksforgeeks&logoColor=A78BFA" />
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HACKERRANK-CODING-0D1224?style=for-the-badge&logo=hackerrank&logoColor=A78BFA" />
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CODECHEF-PROGRAMMING-0D1224?style=for-the-badge&logo=codechef&logoColor=A78BFA" />
+</a>
+
+</div>
 
 ---
 
@@ -428,13 +546,13 @@ Professional learning, technical training, and recognized participation in techn
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=7C3AED" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nina138-git&show_icons=true&hide_border=true&bg_color=080B16&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=6D5DFB" />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
+<img width="49%" src="https://streak-stats.demolab.com?user=nina138-git&hide_border=true&background=080B16&ring=A78BFA&fire=6D5DFB&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nina138-git&layout=compact&langs_count=8&hide_border=true&bg_color=080B16&title_color=A78BFA&text_color=C9D1D9" />
 
 </div>
 
@@ -444,7 +562,7 @@ Professional learning, technical training, and recognized participation in techn
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=nina138-git&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" />
 
 </div>
 
@@ -454,7 +572,7 @@ Professional learning, technical training, and recognized participation in techn
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nina138-git&bg_color=080B16&color=C4B5FD&line=6D5DFB&point=A78BFA&area=true&hide_border=true&custom_title=ENGINEERING%20ACTIVITY" width="100%" />
 
 </div>
 
@@ -464,7 +582,7 @@ Professional learning, technical training, and recognized participation in techn
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+<img src="https://raw.githubusercontent.com/nina138-git/nina138-git/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
 
@@ -483,6 +601,7 @@ Professional learning, technical training, and recognized participation in techn
 - Automation workflows
 - Python software projects
 - Database-driven applications
+- Voice-enabled AI assistants
 
 </td>
 <td width="50%" valign="top">
@@ -495,6 +614,7 @@ Professional learning, technical training, and recognized participation in techn
 - Machine Learning Fundamentals
 - Full-Stack Development
 - Data Structures & Algorithms
+- AI-Assisted Development
 
 </td>
 </tr>
@@ -509,6 +629,7 @@ Professional learning, technical training, and recognized participation in techn
 - Voice-enabled AI
 - Cloud Technologies
 - Intelligent Automation
+- API Integration
 
 </td>
 <td width="50%" valign="top">
@@ -536,25 +657,25 @@ Let's connect, collaborate, and build meaningful technology together.
 
 <br/>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:alinakashif138@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-0D1224?style=for-the-badge&logo=gmail&logoColor=A78BFA" />
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/alina-kashif-92b4b0360">
+<img src="https://img.shields.io/badge/LINKEDIN-0D1224?style=for-the-badge&logo=linkedin&logoColor=A78BFA" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://github.com/nina138-git">
+<img src="https://img.shields.io/badge/GITHUB-0D1224?style=for-the-badge&logo=github&logoColor=A78BFA" />
 </a>
 
 <br/><br/>
 
-**Open to collaboration | Engineering | AI | Automation | Innovation**
+**SOFTWARE ENGINEERING | ARTIFICIAL INTELLIGENCE | AUTOMATION**
+
+<br/>
+
+`Open to Collaboration` · `Continuous Learning` · `Building Solutions`
 
 </div>
 
@@ -568,6 +689,6 @@ Let's connect, collaborate, and build meaningful technology together.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338CA,50:6D28D9,100:312E81&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:171D35,100:080B16&height=130&section=footer" width="100%" />
 
 </div>
